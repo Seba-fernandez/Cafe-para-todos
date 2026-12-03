@@ -1,6 +1,6 @@
 # Encuesta Docta Builders
 
-> Estado: **v3 (3 dic 2026)**. Suma las preguntas que propuso Sebas (motivo en [`../decisiones/2026-12-03-encuesta-v3.md`](../decisiones/2026-12-03-encuesta-v3.md)). Se comparte por QR en Docta Builders el **vie 4 dic 2026** y queda abierta hasta el vie 11 dic. Hipótesis y umbrales en el [`README.md`](README.md).
+> Estado: **v4 (3 dic 2026)**. Suma las preguntas que propuso Sebas, permite marcar varias cuando la respuesta es "depende" y separa los públicos (motivo en [`../decisiones/2026-12-03-encuesta-v4.md`](../decisiones/2026-12-03-encuesta-v4.md)). Se comparte por QR en Docta Builders el **vie 4 dic 2026** y queda abierta hasta el vie 11 dic. Hipótesis y umbrales en el [`README.md`](README.md).
 
 ## Para qué sirve
 Es la parte rápida de la validación. En 2 minutos, mucha gente cuenta cómo elige dónde tomar café, para qué va y qué le salió mal. Con eso vemos si los problemas que suponemos aparecen de verdad y qué es lo que más quieren saber antes de ir. Las entrevistas después profundizan.
@@ -17,7 +17,7 @@ Cada persona tiene su forma de elegir: hay quien va siempre al mismo, quien cami
 
 **Intro (la ve al abrir):**
 > Hola, soy Seba. Estoy armando una app para encontrar cafeterías en Córdoba. Cada uno tiene su forma de elegir dónde tomar un café y quiero entender la tuya.
-> Son 9 preguntas que se contestan tocando, más una opcional al final. Tardás unos 2 minutos y no te pido nombre ni mail.
+> Todo se contesta tocando, tardás unos 2 minutos y no te pido nombre ni mail. Si en alguna pregunta tu respuesta es "depende", marcá todas las que van con vos.
 
 **Pantalla 1**
 
@@ -27,16 +27,16 @@ Casi todos los días · Una o dos veces por semana · Un par de veces al mes · 
 **Pantalla 2 · Cómo elegís**
 
 **E2 · Cuando querés ir a un café que no conocés, ¿por dónde buscás?** (varias)
-Google Maps · Busco en Google · Instagram o TikTok · Le pregunto a alguien que conozco · Camino por la zona y entro donde me tinca · Una app de cafés · Voy siempre a los mismos y no busco
+Google Maps · Busco en Google · Instagram o TikTok · Facebook o grupos de WhatsApp · Le pregunto a alguien que conozco · Camino por la zona y entro donde me tinca · Una app de cafés · Voy siempre a los mismos y no busco
 
-**E3 · ¿Para qué salís a tomar café más seguido?** (hasta 2)
+**E3 · ¿Para qué salís a tomar café más seguido?** (hasta 3)
 Para trabajar o estudiar · Para juntarme con amigos o familia · Para una reunión de laburo · Para una cita · Al paso entre una cosa y otra · Por el café en sí · Para despejarme un rato
 
-**E4 · Si tuvieras que elegir uno, ¿cuál es más tu lugar?** (una opción)
-Una cafetería de especialidad · Un café tradicional de los de siempre · Un café al paso · Un barcito que también tiene café · Una cadena tipo Havanna o Café Martínez · Depende de para qué voy
+**E4 · ¿Qué tipo de café es tu lugar?** (varias: "Marcá todos los que van con vos.")
+Una cafetería de especialidad · Un café tradicional de los de siempre · Un café al paso · Un barcito que también tiene café · Una cadena tipo Havanna o Café Martínez
 
-**E5 · Cuando vas a un café, ¿cuánto te quedás más o menos?** (una opción)
-Menos de media hora · De media hora a una hora · De una a dos horas · Más de dos horas · Depende mucho del día
+**E5 · Cuando vas a un café, ¿cuánto te quedás más o menos?** (varias: "Si depende del día, marcá todas las que te pasan.")
+Menos de media hora · De media hora a una hora · De una a dos horas · Más de dos horas
 
 **Pantalla 3 · Lo que te pasó**
 
@@ -54,7 +54,13 @@ Si está abierto ahora · Qué tan cerca me queda · Qué tan bueno es el café 
 **E9 · ¿En qué zona de Córdoba tomás café más seguido?** (lista desplegable)
 Alberdi · Alta Córdoba · Argüello · Centro · Cerro de las Rosas · Cofico · General Paz · Güemes · Jardín · Nueva Córdoba · Observatorio · San Vicente · Urca · Villa Belgrano · Otro barrio de Córdoba capital · Afuera de la capital (Gran Córdoba o alrededores) · No tengo una zona fija · No vivo en Córdoba
 
-**E10 · ¿Hay algo de cómo elegís tu café que no te pregunté? Contalo como te salga.** (texto libre, opcional)
+**E10 · ¿Cuántos años tenés?** (una opción)
+Menos de 18 · 18 a 24 · 25 a 34 · 35 a 44 · 45 a 54 · 55 a 64 · 65 o más · Prefiero no decirlo
+
+**E11 · ¿Cómo te llegó esta encuesta?** (una opción, viene marcada según el link)
+En Docta Builders · Me la pasó alguien que conozco · La vi en redes · Por otro lado
+
+**E12 · ¿Hay algo de cómo elegís tu café que no te pregunté? Contalo como te salga.** (texto libre, opcional)
 
 **Mensaje final:**
 > Gracias, me ayudaste un montón.
@@ -66,30 +72,32 @@ Alberdi · Alta Córdoba · Argüello · Centro · Cerro de las Rosas · Cofico 
 | E1 Frecuencia | Quién toma café seguido; su respuesta pesa más | Saber a quién le hablamos primero |
 | E2 Por dónde busca | Contra quién competimos de verdad (Maps, Instagram, el boca a boca, la costumbre) | De dónde sacar usuarios y qué no tenemos que copiar |
 | E3 Para qué sale | Las situaciones reales: trabajo, juntada, reunión, cita, al paso | Filtros por momento ("para una cita", "para trabajar") en vez de solo por tipo |
-| E4 Cuál es más su lugar | Si hay vida más allá de la especialidad (H1). "Depende" también la confirma | Si mostramos todos los tipos o solo especialidad |
+| E4 Qué café es su lugar | Si hay vida más allá de la especialidad (H1) y cuánta gente usa más de un tipo | Si mostramos todos los tipos juntos o separamos mundos |
 | E5 Cuánto se queda | Cuánto pesa poder quedarse. Cruzada con E3, separa al que trabaja del que pasa | Si "me puedo quedar" va en la ficha principal |
 | E6 Último momento | Si encontrar lugar para un plan improvisado cuesta (H8) | Si vale una búsqueda rápida tipo "abierto ahora, cerca, con lugar" |
 | E7 Qué le pasó | Los problemas reales: dato viejo (H2), trabajo (H3), accesibilidad (H4), señal (H6), alimentación (H7) | Qué datos tenemos que confirmar sí o sí |
 | E8 Qué le sirve saber | El ranking de lo que importa | El orden de la información en la ficha y los filtros |
 | E9 Zona | Dónde se mueve la gente | Elegir el barrio piloto |
-| E10 Abierta | Lo que no se nos ocurrió | Ideas nuevas para las entrevistas |
+| E10 Edad y E11 Origen | Separar al público tech del evento de los conocidos y los adultos | Que un grupo no tape al otro: la pestaña "Por grupo" muestra cada uno aparte |
+| E12 Abierta | Lo que no se nos ocurrió | Ideas nuevas para las entrevistas |
 
 ## Dónde llegan las respuestas
-Todo lo arma un script de Google Apps Script que se corre una sola vez (está en el repo privado, `etapa-1b/encuesta/`). Crea una carpeta en Drive con:
-1. **La encuesta** en Google Forms, con el link corto para el QR.
-2. **Una planilla de respuestas** con tres pestañas:
-   - **Respuestas:** una fila por persona, tal cual la carga Forms.
-   - **Resumen:** se actualiza sola. Muestra cuántas respuestas hay, el porcentaje de cada opción, un ranking de lo que más quieren saber, un ranking de zonas y una línea por hipótesis con su lectura automática ("Faltan respuestas", "Acompaña", "Mixto", "Contradice"), según los umbrales del README.
-   - **Revisar:** respuestas contradictorias (por ejemplo, "No me pasó ninguna" junto con otra opción). No se borran: se miran a mano.
+Todo lo arma un script de Google Apps Script que se corre una sola vez (en el repo privado, `etapa-1b/encuesta/`). Crea una carpeta en Drive con:
+1. **La encuesta** en Google Forms y tres links: uno para el QR del evento (ya trae marcado "En Docta Builders"), uno para mandar a conocidos y adultos (trae marcado "Me la pasó alguien que conozco") y uno sin nada marcado.
+2. **Una planilla de respuestas** con cuatro pestañas:
+   - **Respuestas:** una fila por persona.
+   - **Resumen:** se actualiza sola. Muestra porcentajes por opción, rankings (qué quieren saber, por dónde buscan y zonas) y una línea por hipótesis con su lectura automática.
+   - **Por grupo:** las mismas lecturas separadas en Docta Builders, conocidos y otros, menores de 35, 35 o más, y todos.
+   - **Revisar:** respuestas contradictorias para mirar a mano.
 3. **El formulario de contacto** y **su planilla aparte**, con los datos personales separados de las respuestas.
 
-Además, la pestaña "Respuestas" del propio Forms muestra gráficos de cada pregunta sin hacer nada.
+**Para pasarle los resultados a Claude:** en la planilla, Archivo → Descargar → CSV de la pestaña "Respuestas", y subirlo al repo privado en `etapa-1b/notas-crudas/` o pegarlo en el chat. Nunca la planilla de contactos.
 
 ## Antes del evento
 1. Correr el script y abrir el link de la encuesta en el celular.
 2. Contestarla 2 o 3 veces con respuestas distintas y ver que aparezcan en el Resumen.
 3. Borrar esas respuestas de prueba en Forms (Respuestas → menú → Eliminar todas las respuestas).
-4. Sacar el QR desde Chrome (compartir → Crear código QR) con el link corto y probarlo en un Android y en un iPhone, con wifi y con datos.
+4. Sacar el QR desde Chrome (compartir → Crear código QR) con el **link del evento** y probarlo en un Android y en un iPhone, con wifi y con datos.
 5. Texto para poner abajo del QR: **"¿Cómo elegís dónde tomar un café? 2 minutos, anónima."**
 
 ## Cómo se lee

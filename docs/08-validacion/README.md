@@ -16,7 +16,7 @@ Reglas de lectura (valen para todo lo de esta carpeta):
 |---|---|
 | [`guia-entrevistas-usuarios.md`](guia-entrevistas-usuarios.md) | Guía de 30–40 min para las 8 entrevistas a usuarios |
 | [`guia-entrevistas-duenos.md`](guia-entrevistas-duenos.md) | Guía para las 2 entrevistas a dueños de cafetería |
-| [`encuesta-docta-builders.md`](encuesta-docta-builders.md) | Encuesta de 5 preguntas para pegar en Google Forms o Tally |
+| [`encuesta-docta-builders.md`](encuesta-docta-builders.md) | Encuesta de 8 preguntas en Google Forms, armada por script, con resumen automático |
 
 ## Hipótesis
 Salen de `01-vision.md` (diferenciales) y `03-competencia.md` (diferenciales candidatos). H7 reúne las preguntas que `02-research-usuarios.md` marca "sin fuentes".
@@ -37,14 +37,14 @@ Los números son los de las preguntas en cada documento (N = núcleo, R = repreg
 
 | Hipótesis | Entrevistas a usuarios | Entrevistas a dueños | Encuesta |
 |---|---|---|---|
-| H1 tipos | N1, N2, N5, bloque fanático (F4–F5), C2 | A1, A2 | E1, E2 |
-| H2 frescura y fuente | N6, N3, C3, C4 | B3, B4, B5 | E3, E4 |
-| H3 apto para trabajar | N7, bloque remoto (T1–T8), C5 (ranking) | B5 | E2, E4 |
-| H4 accesibilidad | Bloque discapacidad (A1–A8), bloque mayores (M4–M5), C5 | B5 (qué saben de su propio local) | E4 (apenas, ver sesgo) |
+| H1 tipos | N1, N2, N5, bloque fanático (F4–F5), C2 | A1, A2 | E2, E3 |
+| H2 frescura y fuente | N6, N3, C3, C4 | B3, B4, B5 | E4, E5, E6 |
+| H3 apto para trabajar | N7, bloque remoto (T1–T8), C5 (ranking) | B5 | E3, E5 |
+| H4 accesibilidad | Bloque discapacidad (A1–A8), bloque mayores (M4–M5), C5 | B5 (qué saben de su propio local) | E5 (apenas, ver sesgo) |
 | H5 dueños | no aplica | Toda la guía; núcleo en bloque D (D1–D8) | no aplica |
-| H6 mala señal | N8, bloque mayores (M6), C6 | B6 | E3, E4 |
-| H7 exploratoria | N1 (¿con quién ibas?), N5, M1–M8, C5 | no aplica | E4 (sin TACC y leche vegetal) |
-| Barrio | N2 y pregunta de cierre (Z1) | A1 (dónde está su local) | E5 |
+| H6 mala señal | N8, bloque mayores (M6), C6 | B6 | E4, E5 |
+| H7 exploratoria | N1 (¿con quién ibas?), N5, M1–M8, C5 | no aplica | E5 (sin TACC y leche vegetal) |
+| Barrio | N2 y pregunta de cierre (Z1) | A1 (dónde está su local) | E7 |
 
 ## Criterios para dar cada hipótesis por resuelta
 Base: 8 entrevistas a usuarios (3 remotos o estudiantes, 2 fanáticos, 2 mayores, 1 persona con discapacidad), 2 a dueños y la encuesta. Mínimo para leer la encuesta: **30 respuestas válidas**. Con menos, la encuesta no suma a ningún veredicto.
@@ -53,14 +53,14 @@ Una "situación real" se cuenta una vez por persona. El veredicto lo define quie
 
 | # | Confirmada si | Descartada si | En cualquier otro caso |
 |---|---|---|---|
-| H1 | ≥ 5 de 8 contaron una situación real de los últimos 3 meses en que eligieron o fueron a un lugar que **no** es de especialidad (bar, tradicional, al paso) **y** en la encuesta E1 esos tipos suman ≥ 40 % | ≤ 2 de 8 y en la encuesta suman < 20 % | Sin evidencia: se reformulan los tipos o se suman entrevistas |
-| H2 | ≥ 5 de 8 contaron una situación real en que un dato desactualizado (cerrado, horario, lugar cambiado) les hizo perder tiempo o cambiar el plan, **y** ≥ 3 de 8 hacen hoy algo para comprobar si el dato está al día (miran la fecha de las reseñas, llaman, preguntan, miran fotos recientes) **y** en E4 ≥ 40 % marcó cerrado, horario distinto o lugar distinto a lo publicado | ≤ 2 de 8 contaron una situación real **y** en E4 < 20 % | Sin evidencia |
-| H3 | ≥ 3 de 3 remotos o estudiantes contaron una vez real en que se fueron, cambiaron de lugar o se incomodaron por enchufes, wifi, ruido o tiempo permitido, **y** en el ranking C5 el grupo "apto para trabajar" queda entre los 3 primeros para ≥ 2 de 3, **y** en E4, entre quienes en E2 eligieron "trabajar o estudiar" (n ≥ 15), ≥ 50 % marcó alguna opción de trabajo | ≤ 1 de 3 contó una situación real, **o** en E4 entre quienes trabajan en cafés < 25 % marcó alguna | Sin evidencia |
+| H1 | ≥ 5 de 8 contaron una situación real de los últimos 3 meses en que eligieron o fueron a un lugar que **no** es de especialidad (bar, tradicional, al paso) **y** en la encuesta E2 esos tipos suman ≥ 40 % | ≤ 2 de 8 y en la encuesta suman < 20 % | Sin evidencia: se reformulan los tipos o se suman entrevistas |
+| H2 | ≥ 5 de 8 contaron una situación real en que un dato desactualizado (cerrado, horario, lugar cambiado) les hizo perder tiempo o cambiar el plan, **y** ≥ 3 de 8 hacen hoy algo para comprobar si el dato está al día (miran la fecha de las reseñas, llaman, preguntan, miran fotos recientes) **y** en E5 ≥ 40 % marcó cerrado, horario distinto o lugar distinto a lo publicado | ≤ 2 de 8 contaron una situación real **y** en E5 < 20 % | Sin evidencia |
+| H3 | ≥ 3 de 3 remotos o estudiantes contaron una vez real en que se fueron, cambiaron de lugar o se incomodaron por enchufes, wifi, ruido o tiempo permitido, **y** en el ranking C5 el grupo "apto para trabajar" queda entre los 3 primeros para ≥ 2 de 3, **y** en E5, entre quienes en E3 eligieron "trabajar o estudiar" (n ≥ 15), ≥ 50 % marcó alguna opción de trabajo | ≤ 1 de 3 contó una situación real, **o** en E5 entre quienes trabajan en cafés < 25 % marcó alguna | Sin evidencia |
 | H4 | La persona con discapacidad contó una situación real de los últimos 12 meses (llamó antes, no pudo entrar o usar el baño, se fue) **y** ≥ 1 de 2 mayores contó otra equivalente (escalón, baño, mesas, ruido, letra chica) | Ninguna de las 3 personas contó una situación real, **y** el relevamiento de 20 cafés muestra que casi ningún local tiene barreras (ese dato viene de otra tarea de la 1b) | Sin evidencia. Con una sola persona con discapacidad **nunca** se generaliza: el máximo es "señal a favor" y se suma una segunda entrevista antes de la etapa 5 |
 | H5 | Los 2 dueños aceptan los pasos del nivel 2 (cuenta, código al teléfono del local, CUIT) **y** al menos 1 acepta el nivel 3 (video de fachada en el local en horario) sin pedir algo a cambio, **y** ninguno lo describe como algo que abandonaría | Los 2 abandonan o rechazan el nivel 2, **o** los 2 rechazan el nivel 3 | Sin evidencia. **Con n = 2 el máximo es "señal a favor" o "señal en contra"**: para confirmar hacen falta 5 dueños (el mismo número que pide la etapa 6) |
-| H6 | ≥ 4 de 8 contaron una situación real del último mes en que la señal o la lentitud del celular les impidió ver información de un lugar, **y** en E4 ≥ 20 % marcó "no cargaba" | ≤ 1 de 8 **y** E4 < 10 % | Sin evidencia. Ojo: el público de Docta tiene buen plan de datos, la encuesta tiende a subestimar este problema; en H6 pesan más las entrevistas |
+| H6 | ≥ 4 de 8 contaron una situación real del último mes en que la señal o la lentitud del celular les impidió ver información de un lugar, **y** en E5 ≥ 20 % marcó "no cargaba" | ≤ 1 de 8 **y** E5 < 10 % | Sin evidencia. Ojo: el público de Docta tiene buen plan de datos, la encuesta tiende a subestimar este problema; en H6 pesan más las entrevistas |
 | H7 | Cada tema (mayores, sin TACC, leche vegetal, familias) pasa a "hipótesis con evidencia" si aparece **sin que se lo preguntemos** en ≥ 2 entrevistas distintas con una situación real | No se descarta nada: si no aparece, queda "sin evidencia" | Sin evidencia |
-| Barrio | No hay umbral de confirmación: se junta la cantidad de menciones en N2, Z1, A1 y E5 y se cruza con cuántas cafeterías tiene cada barrio (relevamiento de la 1b). La decisión es del tech lead con esa tabla | — | — |
+| Barrio | No hay umbral de confirmación: se junta la cantidad de menciones en N2, Z1, A1 y E7 y se cruza con cuántas cafeterías tiene cada barrio (relevamiento de la 1b). La decisión es del tech lead con esa tabla | — | — |
 
 **Cómo se anota el veredicto en la tabla final:** ✅ confirmada, 🟨 sin evidencia o señal parcial, y "Descartada" en texto. Cada fila cita los códigos que la sostienen (P03, P05…) y la cantidad exacta, nunca "varios".
 

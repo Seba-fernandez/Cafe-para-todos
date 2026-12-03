@@ -30,6 +30,11 @@
 | V7 | Fotos con personas reconocibles | ⬜ | Política de consentimiento + baja a pedido |
 | V8 | ¿Quién revisa a mano, en cuánto tiempo y a qué costo? | ⬜ | Definir antes de abrir altas |
 | V9 | El dueño pierde el teléfono del local o el acceso a su cuenta | ⬜ | Recuperación con nueva verificación nivel 3; la ficha no se pierde |
+| V10 | El "teléfono del local" es el WhatsApp personal del dueño (nivel 2) | ⬜ | Validar en las entrevistas a dueños (etapa 1b) |
+| V11 | El CUIT está a nombre de un socio o de otra sociedad | ⬜ | Validar en la etapa 1b; posible vínculo declarado + nivel 3 |
+| V12 | El dueño verifica desde la cocina o el depósito y la ubicación da más de 50 m | ⬜ | Margen por precisión del GPS y reintento en la puerta |
+| V13 | El nivel 3 falla por mala señal justo en el local | ⬜ | Video grabado sin conexión con código y hora, se sube después dentro de un plazo |
+| V14 | El video de fachada muestra clientes reconocibles | ⬜ | Privado y con borrado (L5); instrucción de encuadre antes de grabar. Ver V7 |
 
 ## Reseñas
 | # | Caso | Estado | Propuesta |
@@ -56,3 +61,13 @@
 | L5 | Retención de videos de verificación y CUIT | 🟨 | Videos privados, borrado a los 90 días de aprobados; CUIT no se publica |
 | L3 | Responsable legal y registro de base en la AAIP | ⬜ | Consultar abogado |
 | L4 | Borrado de cuenta y datos | 🟨 | Desde la app, en un paso, con confirmación |
+
+## Validación (etapa 1b)
+| # | Caso | Estado | Propuesta |
+|---|---|---|---|
+| I1 | Consentimiento sin responsable ni contacto definido | ⬜ | Completar antes de la primera entrevista (depende de L3) |
+| I2 | Solo 2 dueños y 1 persona con discapacidad: no alcanza para confirmar | 🟨 | Sumar 3 dueños y una segunda persona con otro tipo de discapacidad, o leer como señal |
+| I3 | Discapacidad o restricción alimentaria son datos sensibles | ⬜ | Consentimiento específico aparte, texto a revisar con abogado |
+| I4 | Incentivo para entrevistados (monto, y sesgo si es un café de especialidad) | ⬜ | Decidir monto y formato neutro |
+| I5 | Audio de entrevistas pasado por un servicio de transcripción externo | 🟨 | No usar sin aviso en el consentimiento; audio fuera de git |
+| I6 | El cronograma se corre a enero, con locales cerrados por vacaciones | ⬜ | Cerrar entrevistas a dueños antes del 24 dic |

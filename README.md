@@ -19,6 +19,7 @@ App mobile para elegir café según lo que necesitás ahora: buen café de espec
 | [`docs/05-stack.md`](docs/05-stack.md) | Tecnologías, qué entra al MVP y por qué |
 | [`docs/06-roadmap.md`](docs/06-roadmap.md) | Etapas y criterios de cierre |
 | [`docs/07-edge-cases.md`](docs/07-edge-cases.md) | Casos borde por resolver |
+| [`docs/08-validacion/`](docs/08-validacion/) | Etapa 1b: guías de entrevistas y encuesta |
 | [`docs/backlog.md`](docs/backlog.md) | Lo que queda para después del MVP |
 | [`docs/decisiones/`](docs/decisiones/) | Decisiones importantes con fecha y motivo |
 | [`docs/inspiracion/`](docs/inspiracion/) | Referencias de diseño anotadas |

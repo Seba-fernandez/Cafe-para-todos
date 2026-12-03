@@ -4,7 +4,7 @@
 >
 > **Cómo usarlo:** leelo entero antes de cualquier tarea. Si algo de acá choca con `CLAUDE.md`, gana `CLAUDE.md`. Los docs sueltos en `docs/` son la versión viva; este archivo es la foto completa del arranque y se regenera al cerrar cada etapa.
 >
-> **Privado:** la estrategia del aviso de servicios web está en `privado/` (ignorado por git). No va en este archivo porque el repo puede ser público.
+> **Privado:** lo sensible (datos de personas, notas de entrevistas, estrategia del aviso de servicios web, instrucciones completas para Claude) va al repo privado hermano, no a este. Ver `docs/decisiones/2026-12-03-repo-publico-y-privado.md`.
 
 ## Índice
 1. Pedido original de Sebas (textual)

@@ -11,6 +11,7 @@ App mobile first para encontrar cafeterías cerca, con mapa propio, filtros por 
 3. **Cada decisión deja rastro.** Una decisión importante = un ADR en `docs/decisiones/AAAA-MM-DD-tema.md` (contexto, opciones, elección, consecuencias, edge cases).
 4. **Edge cases primero.** Toda feature de negocio se cierra recién cuando tiene sus edge cases escritos en `docs/07-edge-cases.md`.
 5. **Revisión ciega.** Antes de cerrar una etapa, el agente `revisor` (sin contexto previo) audita lo hecho.
+6. **Dos repos.** Este es público: app oficial y docs de producto sin datos personales. Datos de personas, notas crudas de entrevistas, estrategia comercial sensible, ideas sin filtrar e instrucciones completas para Claude van al repo privado hermano. Ante la duda, privado (ver `docs/decisiones/2026-12-03-repo-publico-y-privado.md`).
 
 ## Agentes y modelos
 | Rol | Archivo | Modelo |

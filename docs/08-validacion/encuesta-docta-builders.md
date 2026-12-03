@@ -64,7 +64,8 @@ En Docta Builders · Me la pasó alguien que conozco · La vi en redes · Por ot
 
 **Mensaje final:**
 > Gracias, me ayudaste un montón.
-> Si te copa charlar media hora sobre esto, dejame tu contacto acá. Es otro formulario, así lo que contestaste recién sigue siendo anónimo: *(link)*
+
+Sin invitación a charlar: la encuesta termina ahí (decisión de Sebas, 4 dic). Las entrevistas se reclutan por otros canales.
 
 ## Qué nos dice cada pregunta
 | Pregunta | Qué aprendemos | Para qué sirve en la app |
